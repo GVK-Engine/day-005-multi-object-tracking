@@ -1,4 +1,4 @@
-# Day 5: Multi-Object Tracking with SORT
+# Multi-Object Tracking with SORT
 
 **Vamshikrishna Gadde | MS Robotics and Autonomous Systems, ASU, Dec 2026**
 
@@ -108,7 +108,7 @@ Prediction happens unconditionally every frame before any new detections are see
 
 ## Connection to the Series
 
-Day 3 trained PointPillars to reduce detection loss by 98.9%. Better detections fed into this tracker would produce dramatically higher MOTA scores. Better detector equals higher MOTA. Every time. The two projects are directly connected.
+The PointPillars detector cut its detection loss by 98.9%. Better detections fed into this tracker would produce dramatically higher MOTA scores. Better detector equals higher MOTA. Every time. The two projects are directly connected.
 
 ---
 
